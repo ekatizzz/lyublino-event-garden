@@ -1,0 +1,55 @@
+{
+  "input": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/constraints_potential_step8.gpkg",
+  "grid_cells": 4225,
+  "total_area_m2": 409999.99999892653,
+  "total_area_ha": 40.99999999989265,
+  "zones": [
+    {
+      "functional_zone": "Path / circulation influence",
+      "cells": 1017,
+      "area_m2": 99665.60898597294,
+      "area_ha": 9.966560898597294,
+      "area_pct": 24.308685118593633
+    },
+    {
+      "functional_zone": "Quiet recreation",
+      "cells": 937,
+      "area_m2": 92246.86356137769,
+      "area_ha": 9.224686356137768,
+      "area_pct": 22.49923501502908
+    },
+    {
+      "functional_zone": "General park landscape",
+      "cells": 875,
+      "area_m2": 85271.85746079973,
+      "area_ha": 8.527185746079972,
+      "area_pct": 20.79801401488366
+    },
+    {
+      "functional_zone": "Potential event space (verify on site)",
+      "cells": 814,
+      "area_m2": 79074.98169807019,
+      "area_ha": 7.907498169807019,
+      "area_pct": 19.286580902018837
+    },
+    {
+      "functional_zone": "Landscape conservation priority",
+      "cells": 488,
+      "area_m2": 44340.68829271527,
+      "area_ha": 4.434068829271527,
+      "area_pct": 10.814802022641798
+    },
+    {
+      "functional_zone": "Built / hard constraint",
+      "cells": 94,
+      "area_m2": 9399.999999990687,
+      "area_ha": 0.9399999999990687,
+      "area_pct": 2.292682926833
+    }
+  ],
+  "notes": [
+    "Preliminary automated zoning, not a heritage-approved plan.",
+    "Railway buffer is not calculated in this step because a verified rail geometry is not included in Step 8 inputs.",
+    "Event-space candidates require on-site checks for heritage restrictions, tree canopy, accessibility, surfaces, noise and emergency access."
+  ]
+}

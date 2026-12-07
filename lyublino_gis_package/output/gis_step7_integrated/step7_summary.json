@@ -1,0 +1,16 @@
+{
+  "potential_grid_layer": "potential_grid_10m",
+  "ndvi_grid_layer": "ndvi_grid_10m",
+  "ndvi_field_used": "ndvi_mean",
+  "grid_cells": 4225,
+  "cells_with_ndvi": 4096,
+  "mean_ndvi_grid": 0.3738537403357096,
+  "median_ndvi_grid": 0.45183953642845154,
+  "class_percent_cells": {
+    "higher vegetation": 37.62,
+    "moderate vegetation": 31.57,
+    "low / non-vegetated mixed": 19.26,
+    "sparse vegetation": 11.55
+  },
+  "caution": "Indicative NDVI classes only. No final suitability score or zone recommendation is generated."
+}

@@ -1,0 +1,8 @@
+{
+  "target_crs": "EPSG:32637",
+  "boundary_area_m2": 410000.0,
+  "boundary_status": "PROVISIONAL square; not official estate/heritage boundary",
+  "processed_layers_dir": "/Users/a1/Downloads/lyublino_gis_package/output/processed_layers",
+  "issues": [],
+  "summary_csv": "/Users/a1/Downloads/lyublino_gis_package/output/processed_layer_summary.csv"
+}

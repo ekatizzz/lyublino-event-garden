@@ -1,0 +1,68 @@
+[
+  {
+    "file": "buildings.gpkg",
+    "layer": "buildings",
+    "features": 39,
+    "geometry_types": "Polygon",
+    "crs": "EPSG:4326",
+    "empty_geometries": 0,
+    "invalid_geometries": 0,
+    "bounds": "37.738;55.686;37.748;55.691",
+    "area_m2": 15716.75
+  },
+  {
+    "file": "green_vegetation.gpkg",
+    "layer": "green_vegetation",
+    "features": 8,
+    "geometry_types": "LineString;Polygon",
+    "crs": "EPSG:4326",
+    "empty_geometries": 0,
+    "invalid_geometries": 0,
+    "bounds": "37.738;55.686;37.748;55.691",
+    "area_m2": 370945.08
+  },
+  {
+    "file": "paths_roads.gpkg",
+    "layer": "paths_roads",
+    "features": 88,
+    "geometry_types": "LineString;MultiLineString;Polygon",
+    "crs": "EPSG:4326",
+    "empty_geometries": 0,
+    "invalid_geometries": 0,
+    "bounds": "37.738;55.686;37.748;55.691",
+    "area_m2": 1058.49
+  },
+  {
+    "file": "points_of_interest.gpkg",
+    "layer": "points_of_interest",
+    "features": 46,
+    "geometry_types": "Point;Polygon",
+    "crs": "EPSG:4326",
+    "empty_geometries": 0,
+    "invalid_geometries": 0,
+    "bounds": "37.738;55.686;37.748;55.691",
+    "area_m2": 9431.72
+  },
+  {
+    "file": "provisional_boundary.gpkg",
+    "layer": "boundary",
+    "features": 1,
+    "geometry_types": "Polygon",
+    "crs": "EPSG:32637",
+    "empty_geometries": 0,
+    "invalid_geometries": 0,
+    "bounds": "420665.895;6171805.509;421306.208;6172445.822",
+    "area_m2": 410000.0
+  },
+  {
+    "file": "water.gpkg",
+    "layer": "water",
+    "features": 2,
+    "geometry_types": "LineString;Polygon",
+    "crs": "EPSG:4326",
+    "empty_geometries": 0,
+    "invalid_geometries": 0,
+    "bounds": "37.738;55.688;37.748;55.691",
+    "area_m2": 87041.65
+  }
+]

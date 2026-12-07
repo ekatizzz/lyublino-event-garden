@@ -1,0 +1,7 @@
+﻿area_m2,bounds,crs,empty_geometries,features,file,geometry_types,invalid_geometries,layer
+15716.75,37.738;55.686;37.748;55.691,EPSG:4326,0,39,buildings.gpkg,Polygon,0,buildings
+370945.08,37.738;55.686;37.748;55.691,EPSG:4326,0,8,green_vegetation.gpkg,LineString;Polygon,0,green_vegetation
+1058.49,37.738;55.686;37.748;55.691,EPSG:4326,0,88,paths_roads.gpkg,LineString;MultiLineString;Polygon,0,paths_roads
+9431.72,37.738;55.686;37.748;55.691,EPSG:4326,0,46,points_of_interest.gpkg,Point;Polygon,0,points_of_interest
+410000.0,420665.895;6171805.509;421306.208;6172445.822,EPSG:32637,0,1,provisional_boundary.gpkg,Polygon,0,boundary
+87041.65,37.738;55.688;37.748;55.691,EPSG:4326,0,2,water.gpkg,LineString;Polygon,0,water

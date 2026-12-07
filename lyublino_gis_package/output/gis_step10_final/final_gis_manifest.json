@@ -1,0 +1,259 @@
+{
+  "project": "Lyublino — GIS analytical package",
+  "study_boundary": "Accepted provisional working boundary; not an official heritage contour",
+  "study_area_ha": 41.0,
+  "grid_resolution_m": 10,
+  "maps": [
+    {
+      "step": "step5",
+      "filename": "step5_buildings.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step5/buildings.png"
+    },
+    {
+      "step": "step5",
+      "filename": "step5_event_potential.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step5/event_potential.png"
+    },
+    {
+      "step": "step5",
+      "filename": "step5_greens.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step5/greens.png"
+    },
+    {
+      "step": "step5",
+      "filename": "step5_quiet_potential.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step5/quiet_potential.png"
+    },
+    {
+      "step": "step6_ndvi",
+      "filename": "step6_ndvi_ndvi_map.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step6_ndvi/ndvi_map.png"
+    },
+    {
+      "step": "step7_integrated",
+      "filename": "step7_integrated_ndvi_by_grid.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step7_integrated/ndvi_by_grid.png"
+    },
+    {
+      "step": "step7_integrated",
+      "filename": "step7_integrated_ndvi_valid_coverage.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step7_integrated/ndvi_valid_coverage.png"
+    },
+    {
+      "step": "step8_constraints",
+      "filename": "step8_constraints_building_coverage_step8.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/building_coverage_step8.png"
+    },
+    {
+      "step": "step8_constraints",
+      "filename": "step8_constraints_quiet_potential_step8.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/quiet_potential_step8.png"
+    },
+    {
+      "step": "step8_constraints",
+      "filename": "step8_constraints_conservation_priority_step8.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/conservation_priority_step8.png"
+    },
+    {
+      "step": "step8_constraints",
+      "filename": "step8_constraints_event_potential_step8.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/event_potential_step8.png"
+    },
+    {
+      "step": "step8_constraints",
+      "filename": "step8_constraints_ndvi_step8.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/ndvi_step8.png"
+    },
+    {
+      "step": "step9_zoning",
+      "filename": "step9_zoning_functional_zoning_step9.png",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step9_functional_zoning/functional_zoning_step9.png"
+    }
+  ],
+  "copied_datasets": [
+    {
+      "filename": "potential_grid_ndvi_integrated.gpkg",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step7_integrated/potential_grid_ndvi_integrated.gpkg"
+    },
+    {
+      "filename": "constraints_potential_step8.gpkg",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/constraints_potential_step8.gpkg"
+    },
+    {
+      "filename": "functional_zoning_step9.gpkg",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step9_functional_zoning/functional_zoning_step9.gpkg"
+    },
+    {
+      "filename": "zoning_area_summary.csv",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step9_functional_zoning/zoning_area_summary.csv"
+    },
+    {
+      "filename": "zoning_cell_attributes.csv",
+      "source": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step9_functional_zoning/zoning_cell_attributes.csv"
+    }
+  ],
+  "summaries": {
+    "step5": {
+      "boundary_area_m2": 409999.9999989296,
+      "boundary_area_ha": 40.999999999892964,
+      "grid_size_m": 10,
+      "grid_cells": 4225,
+      "layers_loaded": [
+        "vegetation_line",
+        "vegetation_polygon",
+        "poi_clipped_mixed",
+        "buildings_clipped_mixed",
+        "water_polygon",
+        "water_clipped_mixed",
+        "buildings_polygon",
+        "poi_point",
+        "poi_polygon",
+        "boundary_provisional_32637",
+        "paths_line",
+        "water_line",
+        "paths_polygon",
+        "vegetation_clipped_mixed",
+        "paths_clipped_mixed"
+      ],
+      "mapped_area_m2": {
+        "buildings": 15716.495748410616,
+        "green": 255477.00640620917,
+        "paths": 0.0,
+        "water": 87041.6393549574,
+        "poi": 9431.508494109861,
+        "rail": null
+      },
+      "note": "Scores are exploratory proxies from incomplete OSM layers; not legal buffers, not field-verified, and not final suitability."
+    },
+    "step6_ndvi": {
+      "boundary_area_m2": 409999.9999989296,
+      "boundary_area_ha": 40.999999999892964,
+      "source": "Sentinel-2 L2A / Microsoft Planetary Computer STAC",
+      "scene_id": "S2B_MSIL2A_20260717T084559_R107_T37UDB_20260717T110540",
+      "scene_date": "2026-07-17T08:45:59.024000Z",
+      "cloud_cover_percent": 0.000346,
+      "pixel_size_m": 10,
+      "valid_pixel_count": 4096,
+      "ndvi_mean": 0.37385374307632446,
+      "ndvi_median": 0.45183953642845154,
+      "ndvi_min": -0.012185611762106419,
+      "ndvi_max": 0.6636976599693298,
+      "percentiles": {
+        "p10": 0.013286251574754715,
+        "p25": 0.23141910135746002,
+        "p75": 0.5339350700378418,
+        "p90": 0.5740613341331482
+      },
+      "class_percent_valid": {
+        "non_vegetated_or_water_approx": 22.7783203125,
+        "sparse_or_mixed_vegetation": 18.9453125,
+        "moderate_vegetation": 55.419921875,
+        "dense_vegetation": 2.8564453125
+      },
+      "caution": "NDVI is a spectral indicator, not tree health diagnosis. Classes are indicative and affected by season, shadows and mixed pixels."
+    },
+    "step7_integrated": {
+      "potential_grid_layer": "potential_grid_10m",
+      "ndvi_grid_layer": "ndvi_grid_10m",
+      "ndvi_field_used": "ndvi_mean",
+      "grid_cells": 4225,
+      "cells_with_ndvi": 4096,
+      "mean_ndvi_grid": 0.3738537403357096,
+      "median_ndvi_grid": 0.45183953642845154,
+      "class_percent_cells": {
+        "higher vegetation": 37.62,
+        "moderate vegetation": 31.57,
+        "low / non-vegetated mixed": 19.26,
+        "sparse vegetation": 11.55
+      },
+      "caution": "Indicative NDVI classes only. No final suitability score or zone recommendation is generated."
+    },
+    "step8_constraints": {
+      "study_area_m2": 409999.99999892653,
+      "cells": 4225,
+      "ndvi_field": "ndvi_cell_mean",
+      "mean_ndvi": 0.3738537403357096,
+      "mean_building_pct": 3.73758405681681,
+      "mean_osm_vegetation_coverage_proxy": 0.6319731840189595,
+      "event_class_counts": {
+        "Low": 2520,
+        "Medium": 1096,
+        "High": 504
+      },
+      "quiet_class_counts": {
+        "High": 2381,
+        "Low": 951,
+        "Medium": 764
+      },
+      "conservation_class_counts": {
+        "High": 2569,
+        "Low": 984,
+        "Medium": 543
+      },
+      "screened_event_cells": 1141,
+      "method_note": "Weighted screening scores are exploratory proxies, not validated suitability. OSM vegetation may be incomplete/overlapping; NDVI is a mixed-pixel spectral index; heritage restrictions and field inspection are not included."
+    },
+    "step9_zoning": {
+      "input": "/Users/a1/Downloads/lyublino_gis_package/output/gis_step8_constraints_potential/constraints_potential_step8.gpkg",
+      "grid_cells": 4225,
+      "total_area_m2": 409999.99999892653,
+      "total_area_ha": 40.99999999989265,
+      "zones": [
+        {
+          "functional_zone": "Path / circulation influence",
+          "cells": 1017,
+          "area_m2": 99665.60898597294,
+          "area_ha": 9.966560898597294,
+          "area_pct": 24.308685118593633
+        },
+        {
+          "functional_zone": "Quiet recreation",
+          "cells": 937,
+          "area_m2": 92246.86356137769,
+          "area_ha": 9.224686356137768,
+          "area_pct": 22.49923501502908
+        },
+        {
+          "functional_zone": "General park landscape",
+          "cells": 875,
+          "area_m2": 85271.85746079973,
+          "area_ha": 8.527185746079972,
+          "area_pct": 20.79801401488366
+        },
+        {
+          "functional_zone": "Potential event space (verify on site)",
+          "cells": 814,
+          "area_m2": 79074.98169807019,
+          "area_ha": 7.907498169807019,
+          "area_pct": 19.286580902018837
+        },
+        {
+          "functional_zone": "Landscape conservation priority",
+          "cells": 488,
+          "area_m2": 44340.68829271527,
+          "area_ha": 4.434068829271527,
+          "area_pct": 10.814802022641798
+        },
+        {
+          "functional_zone": "Built / hard constraint",
+          "cells": 94,
+          "area_m2": 9399.999999990687,
+          "area_ha": 0.9399999999990687,
+          "area_pct": 2.292682926833
+        }
+      ],
+      "notes": [
+        "Preliminary automated zoning, not a heritage-approved plan.",
+        "Railway buffer is not calculated in this step because a verified rail geometry is not included in Step 8 inputs.",
+        "Event-space candidates require on-site checks for heritage restrictions, tree canopy, accessibility, surfaces, noise and emergency access."
+      ]
+    }
+  },
+  "caveats": [
+    "Functional zoning is preliminary and automated; it is not an approved design plan.",
+    "Working boundary is provisional, approximately 41 ha, and must not be presented as the official heritage boundary.",
+    "Railway buffer was not validated in Step 8 due to lack of verified railway geometry in the loaded supporting layers.",
+    "Sentinel-2 NDVI is a spectral vegetation indicator, not a direct tree health or species inventory.",
+    "Event locations require site verification for heritage restrictions, tree canopy, access, surfaces, emergency logistics, sound and visitor capacity."
+  ]
+}

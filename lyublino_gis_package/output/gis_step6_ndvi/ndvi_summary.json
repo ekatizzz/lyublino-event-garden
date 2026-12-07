@@ -1,0 +1,27 @@
+{
+  "boundary_area_m2": 409999.9999989296,
+  "boundary_area_ha": 40.999999999892964,
+  "source": "Sentinel-2 L2A / Microsoft Planetary Computer STAC",
+  "scene_id": "S2B_MSIL2A_20260717T084559_R107_T37UDB_20260717T110540",
+  "scene_date": "2026-07-17T08:45:59.024000Z",
+  "cloud_cover_percent": 0.000346,
+  "pixel_size_m": 10,
+  "valid_pixel_count": 4096,
+  "ndvi_mean": 0.37385374307632446,
+  "ndvi_median": 0.45183953642845154,
+  "ndvi_min": -0.012185611762106419,
+  "ndvi_max": 0.6636976599693298,
+  "percentiles": {
+    "p10": 0.013286251574754715,
+    "p25": 0.23141910135746002,
+    "p75": 0.5339350700378418,
+    "p90": 0.5740613341331482
+  },
+  "class_percent_valid": {
+    "non_vegetated_or_water_approx": 22.7783203125,
+    "sparse_or_mixed_vegetation": 18.9453125,
+    "moderate_vegetation": 55.419921875,
+    "dense_vegetation": 2.8564453125
+  },
+  "caution": "NDVI is a spectral indicator, not tree health diagnosis. Classes are indicative and affected by season, shadows and mixed pixels."
+}

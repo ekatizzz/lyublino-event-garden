@@ -1,0 +1,32 @@
+{
+  "boundary_area_m2": 409999.9999989296,
+  "boundary_area_ha": 40.999999999892964,
+  "grid_size_m": 10,
+  "grid_cells": 4225,
+  "layers_loaded": [
+    "vegetation_line",
+    "vegetation_polygon",
+    "poi_clipped_mixed",
+    "buildings_clipped_mixed",
+    "water_polygon",
+    "water_clipped_mixed",
+    "buildings_polygon",
+    "poi_point",
+    "poi_polygon",
+    "boundary_provisional_32637",
+    "paths_line",
+    "water_line",
+    "paths_polygon",
+    "vegetation_clipped_mixed",
+    "paths_clipped_mixed"
+  ],
+  "mapped_area_m2": {
+    "buildings": 15716.495748410616,
+    "green": 255477.00640620917,
+    "paths": 0.0,
+    "water": 87041.6393549574,
+    "poi": 9431.508494109861,
+    "rail": null
+  },
+  "note": "Scores are exploratory proxies from incomplete OSM layers; not legal buffers, not field-verified, and not final suitability."
+}

@@ -1,0 +1,6 @@
+﻿layer,feature_count,geometry_types
+buildings,39,{'Polygon': 39}
+paths_roads,88,"{'LineString': 85, 'Polygon': 2, 'MultiLineString': 1}"
+water,2,"{'Polygon': 1, 'LineString': 1}"
+green_vegetation,8,"{'LineString': 4, 'Polygon': 4}"
+points_of_interest,46,"{'Point': 39, 'Polygon': 7}"

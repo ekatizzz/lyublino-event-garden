@@ -1,0 +1,27 @@
+{
+  "project_name": "Lyublino Neurodesign 41 ha",
+  "place_query": "Museum Estate Lyublino, Moscow, Russia",
+  "area_m2": 410000,
+  "project_crs": "EPSG:32637",
+  "overpass_endpoint": "https://overpass-api.de/api/interpreter",
+  "nominatim_endpoint": "https://nominatim.openstreetmap.org/search",
+  "note": "Boundary is provisional until replaced with verified official estate polygon.",
+  "geocoded_place": "Усадьба Н.А. Дурасова, 1, Летняя улица, район Люблино, Москва, Центральный федеральный округ, 109387, Россия",
+  "center_lon_lat": [
+    37.7431512,
+    55.6884859
+  ],
+  "provisional_frame_side_m": 640.31,
+  "provisional_frame_area_m2": 410000,
+  "bbox_wgs84": [
+    37.73796731919404,
+    55.68555764033874,
+    37.748334333809574,
+    55.691413958317376
+  ],
+  "data_sources": [
+    "OpenStreetMap via OSMnx/Overpass",
+    "Nominatim geocoding"
+  ],
+  "warning": "Study frame is a provisional square and is NOT the official estate boundary. Validate and replace before spatial conclusions. OSM completeness varies."
+}

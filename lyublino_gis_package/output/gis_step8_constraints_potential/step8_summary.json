@@ -1,0 +1,25 @@
+{
+  "study_area_m2": 409999.99999892653,
+  "cells": 4225,
+  "ndvi_field": "ndvi_cell_mean",
+  "mean_ndvi": 0.3738537403357096,
+  "mean_building_pct": 3.73758405681681,
+  "mean_osm_vegetation_coverage_proxy": 0.6319731840189595,
+  "event_class_counts": {
+    "Low": 2520,
+    "Medium": 1096,
+    "High": 504
+  },
+  "quiet_class_counts": {
+    "High": 2381,
+    "Low": 951,
+    "Medium": 764
+  },
+  "conservation_class_counts": {
+    "High": 2569,
+    "Low": 984,
+    "Medium": 543
+  },
+  "screened_event_cells": 1141,
+  "method_note": "Weighted screening scores are exploratory proxies, not validated suitability. OSM vegetation may be incomplete/overlapping; NDVI is a mixed-pixel spectral index; heritage restrictions and field inspection are not included."
+}

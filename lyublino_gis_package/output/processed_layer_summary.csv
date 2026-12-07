@@ -1,0 +1,10 @@
+﻿theme,geometry_family,features,area_m2_sum,length_m_sum,crs
+buildings,polygon,39,15716.5,0.0,EPSG:32637
+vegetation,polygon,4,370940.08,0.0,EPSG:32637
+vegetation,line,4,0.0,771.36,EPSG:32637
+paths,polygon,2,1058.49,0.0,EPSG:32637
+paths,line,87,0.0,8743.34,EPSG:32637
+water,polygon,1,87041.64,0.0,EPSG:32637
+water,line,1,0.0,713.34,EPSG:32637
+poi,polygon,7,9431.51,0.0,EPSG:32637
+poi,point,39,0.0,0.0,EPSG:32637

@@ -1,0 +1,4 @@
+﻿Indicator;Valid pixels;Minimum;Maximum;Mean;Median;Standard deviation
+Elevation_m;440;125.0;149.694;135.481;137.012;6.661
+Slope_degrees;440;0.0;14.541;5.145;4.305;3.639
+Aspect_degrees;441;0.0;359.712;175.299;178.992;108.741
